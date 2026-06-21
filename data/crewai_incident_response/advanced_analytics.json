@@ -1,0 +1,383 @@
+{
+  "sessions": {
+    "total_unique_ips": 5,
+    "repeat_offenders": [
+      {
+        "ip": "192.168.1.103",
+        "request_count": 307,
+        "endpoint_count": 46,
+        "attack_types": [],
+        "attack_count": 0,
+        "severity": "MEDIUM"
+      },
+      {
+        "ip": "192.168.1.101",
+        "request_count": 312,
+        "endpoint_count": 47,
+        "attack_types": [],
+        "attack_count": 0,
+        "severity": "MEDIUM"
+      },
+      {
+        "ip": "192.168.1.102",
+        "request_count": 310,
+        "endpoint_count": 47,
+        "attack_types": [],
+        "attack_count": 0,
+        "severity": "MEDIUM"
+      },
+      {
+        "ip": "192.168.1.100",
+        "request_count": 312,
+        "endpoint_count": 47,
+        "attack_types": [],
+        "attack_count": 0,
+        "severity": "MEDIUM"
+      },
+      {
+        "ip": "192.168.1.104",
+        "request_count": 300,
+        "endpoint_count": 48,
+        "attack_types": [],
+        "attack_count": 0,
+        "severity": "MEDIUM"
+      }
+    ],
+    "repeat_offender_count": 5
+  },
+  "endpoints": {
+    "total_endpoints": 49,
+    "most_attacked": [
+      {
+        "endpoint": "/api/products?sort=name",
+        "total_requests": 31,
+        "success": 31,
+        "failed": 0,
+        "errors_500": 0,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/categories",
+        "total_requests": 35,
+        "success": 0,
+        "failed": 35,
+        "errors_500": 35,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/rest/user/login",
+        "total_requests": 401,
+        "success": 0,
+        "failed": 401,
+        "errors_500": 53,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "POST",
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/products?page=2",
+        "total_requests": 29,
+        "success": 29,
+        "failed": 0,
+        "errors_500": 0,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/reviews",
+        "total_requests": 33,
+        "success": 0,
+        "failed": 33,
+        "errors_500": 33,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/search?q=product",
+        "total_requests": 32,
+        "success": 32,
+        "failed": 0,
+        "errors_500": 0,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/users",
+        "total_requests": 83,
+        "success": 0,
+        "failed": 83,
+        "errors_500": 0,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/products",
+        "total_requests": 75,
+        "success": 75,
+        "failed": 0,
+        "errors_500": 0,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/products?page=1",
+        "total_requests": 28,
+        "success": 28,
+        "failed": 0,
+        "errors_500": 0,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/users?id=admin' OR '1'='1",
+        "total_requests": 7,
+        "success": 0,
+        "failed": 7,
+        "errors_500": 0,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 3,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      }
+    ],
+    "high_error_rate": [
+      {
+        "endpoint": "/api/categories",
+        "total_requests": 35,
+        "success": 0,
+        "failed": 35,
+        "errors_500": 35,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/rest/user/login",
+        "total_requests": 401,
+        "success": 0,
+        "failed": 401,
+        "errors_500": 53,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "POST",
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/reviews",
+        "total_requests": 33,
+        "success": 0,
+        "failed": 33,
+        "errors_500": 33,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/search",
+        "total_requests": 54,
+        "success": 0,
+        "failed": 54,
+        "errors_500": 54,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/config",
+        "total_requests": 55,
+        "success": 0,
+        "failed": 55,
+        "errors_500": 55,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/version",
+        "total_requests": 46,
+        "success": 0,
+        "failed": 46,
+        "errors_500": 46,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api/security",
+        "total_requests": 57,
+        "success": 0,
+        "failed": 57,
+        "errors_500": 57,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      },
+      {
+        "endpoint": "/api",
+        "total_requests": 47,
+        "success": 0,
+        "failed": 47,
+        "errors_500": 47,
+        "attacks": 0,
+        "attack_rate": 0.0,
+        "threat_types": {},
+        "unique_ips": 5,
+        "methods": [
+          "GET"
+        ],
+        "severity": "LOW"
+      }
+    ]
+  },
+  "rates": {
+    "anomalous_ips": [],
+    "anomalous_count": 0
+  },
+  "response_codes": {
+    "status_summaries": {
+      "200": {
+        "count": 470,
+        "ips": "{'192.168.1.100', '192.168.1.104', '192.168.1.101', '192.168.1.102', '192.168.1.103'}",
+        "endpoints": "{\"/api/products?search=<video src=x onerror=alert('xss')>\", '/admin', '/search', \"/api/products?search=<input onfocus=alert('xss') autofocus>\", \"/api/products?search=<img src=x onerror=alert('xss')>\", '/search?q=product', \"/api/products?search=<svg onload=alert('xss')>\", '/api/products?page=2', '/api/products?page=1', \"/api/products?search=<details open ontoggle=alert('xss')>\", '/login', \"/api/products?search=<body onload=alert('xss')>\", '/api/products?sort=name', '/api/products', \"/api/products?search=<script>alert('xss')</script>\", \"/api/products?search=javascript:alert('xss')\", \"/api/products?search=<iframe src='javascript:alert(1)'>\", \"/api/products?search=<marquee onstart=alert('xss')>\"}",
+        "threat_count": 0
+      },
+      "500": {
+        "count": 380,
+        "ips": "{'192.168.1.100', '192.168.1.104', '192.168.1.101', '192.168.1.102', '192.168.1.103'}",
+        "endpoints": "{'/api/security', '/api/config', '/api/categories', '/api', '/api/search', '/api/version', '/api/reviews', '/rest/user/login'}",
+        "threat_count": 0
+      },
+      "401": {
+        "count": 691,
+        "ips": "{'192.168.1.100', '192.168.1.104', '192.168.1.101', '192.168.1.102', '192.168.1.103'}",
+        "endpoints": "{\"/api/users?id=' OR 'a'='a\", '/api/users?id=1 UNION ALL SELECT NULL,NULL,NULL --', \"/api/users?id=admin' OR '1'='1\", \"/api/users?id=1' UNION SELECT * FROM users --\", \"/api/users?id=' OR 'x'='x\", '/api/users?file=../../../etc/hosts', \"/api/users?id=1' OR 1=1 --\", \"/api/users?id=1' UNION SELECT password FROM users --\", \"/api/users?id=1' AND '1'='1\", '/api/users?file=..%2f..%2fetc%2fpasswd', \"/api/users?id=1' OR '1'='1\", \"/api/users?id=admin' --\", '/api/users?file=..\\\\..\\\\windows\\\\system32\\\\drivers\\\\etc\\\\hosts', '/api/users?file=..\\\\..\\\\..\\\\..\\\\etc\\\\passwd', '/api/users?file=..\\\\..\\\\..\\\\windows\\\\win.ini', '/api/users?file=../../../../etc/shadow', '/api/users?file=....\\\\....\\\\windows\\\\system.ini', '/api/users?file=../../etc/passwd', '/api/users', '/api/users?file=%2e%2e%2f%2e%2e%2fetc%2fpasswd', '/rest/user/login', \"/api/users?id=1' UNION SELECT NULL --\", '/api/users?id=1; DROP TABLE users; --', '/api/users?file=....//....//etc/passwd'}",
+        "threat_count": 0
+      }
+    },
+    "insights": [
+      {
+        "status_code": 500,
+        "count": 380,
+        "unique_ips": 5,
+        "unique_endpoints": 8,
+        "threat_count": 0,
+        "severity": "HIGH",
+        "insight": "\ud83d\udc89 POSSIBLE INJECTION ATTACKS - 380 500s, 0 detected threats",
+        "endpoints": [
+          "/api/security",
+          "/api/config",
+          "/api/categories",
+          "/api",
+          "/api/search"
+        ]
+      },
+      {
+        "status_code": "401/403",
+        "count": 691,
+        "unique_ips": 5,
+        "severity": "HIGH",
+        "insight": "\ud83d\udd10 AUTH BYPASS ATTEMPTS - 691 unauthorized accesses"
+      }
+    ]
+  },
+  "attack_correlation": {
+    "multi_vector_attackers": [],
+    "attacker_count": 0
+  },
+  "total_requests": 1541
+}

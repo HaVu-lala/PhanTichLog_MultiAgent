@@ -1,0 +1,1385 @@
+{
+  "timestamp": "2026-04-04T07:50:17.078487",
+  "total_threats": 195,
+  "threat_summary": {
+    "SQL_INJECTION": 44,
+    "XSS": 49,
+    "PATH_TRAVERSAL": 42,
+    "SCANNER_ACTIVITY": 55,
+    "BRUTE_FORCE": 5
+  },
+  "attacker_ips": [
+    "192.168.1.100",
+    "192.168.1.101",
+    "192.168.1.102",
+    "192.168.1.103",
+    "192.168.1.104"
+  ],
+  "threats": [
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?id=admin' OR '1'='1",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?id=1' OR 1=1 --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?id=1' OR 1=1 --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?id=' OR 'a'='a",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?id=' OR 'x'='x",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?id=admin' OR '1'='1",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?id=1' OR '1'='1",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?id=' OR 'a'='a",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?id=1' UNION SELECT * FROM users --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?id=1' UNION SELECT * FROM users --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?id=' OR 'x'='x",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?id=admin' --",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?id=1' UNION SELECT * FROM users --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?id=' OR 'a'='a",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?id=1; DROP TABLE users; --",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?id=1' UNION SELECT password FROM users --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?id=' OR 'x'='x",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?id=1; DROP TABLE users; --",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?id=1' OR '1'='1",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?id=1' UNION SELECT password FROM users --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?id=1' UNION SELECT NULL --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?id=admin' --",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?id=admin' --",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?id=' OR 'x'='x",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?id=' OR 'x'='x",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?id=admin' --",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?id=1' OR '1'='1",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?id=1' OR 1=1 --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?id=1' UNION SELECT * FROM users --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?id=1' UNION SELECT password FROM users --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?id=1' UNION SELECT password FROM users --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?id=admin' OR '1'='1",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?id=1' UNION SELECT password FROM users --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?id=' OR 'a'='a",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?id=1' UNION SELECT NULL --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?id=1' OR 1=1 --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?id=1' OR '1'='1",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?id=1; DROP TABLE users; --",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?id=1' OR '1'='1",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?id=1' UNION SELECT NULL --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?id=1; DROP TABLE users; --",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?id=1' UNION SELECT NULL --",
+      "confidence_score": 85,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?id=1; DROP TABLE users; --",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SQL_INJECTION",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?id=' OR 'a'='a",
+      "confidence_score": 80,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products?search=<img src=x onerror=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products?search=<details open ontoggle=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products?search=<body onload=alert('xss')>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products?search=<body onload=alert('xss')>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products?search=<svg onload=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products?search=<iframe src='javascript:alert(1)'>",
+      "confidence_score": 89,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products?search=javascript:alert('xss')",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products?search=<svg onload=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products?search=<script>alert('xss')</script>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products?search=<img src=x onerror=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products?search=<script>alert('xss')</script>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products?search=<img src=x onerror=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/products?search=<img src=x onerror=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products?search=<img src=x onerror=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products?search=javascript:alert('xss')",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products?search=<iframe src='javascript:alert(1)'>",
+      "confidence_score": 89,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products?search=<marquee onstart=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products?search=<marquee onstart=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products?search=<script>alert('xss')</script>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products?search=javascript:alert('xss')",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products?search=javascript:alert('xss')",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products?search=<video src=x onerror=alert('xss')>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products?search=<script>alert('xss')</script>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products?search=<svg onload=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products?search=<input onfocus=alert('xss') autofocus>",
+      "confidence_score": 89,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/products?search=<body onload=alert('xss')>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/products?search=<svg onload=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products?search=<details open ontoggle=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products?search=<svg onload=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products?search=<marquee onstart=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products?search=<iframe src='javascript:alert(1)'>",
+      "confidence_score": 89,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products?search=<video src=x onerror=alert('xss')>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products?search=<body onload=alert('xss')>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/products?search=<script>alert('xss')</script>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/products?search=<iframe src='javascript:alert(1)'>",
+      "confidence_score": 89,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products?search=<input onfocus=alert('xss') autofocus>",
+      "confidence_score": 89,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products?search=<details open ontoggle=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products?search=<iframe src='javascript:alert(1)'>",
+      "confidence_score": 89,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products?search=<video src=x onerror=alert('xss')>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products?search=<video src=x onerror=alert('xss')>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products?search=<input onfocus=alert('xss') autofocus>",
+      "confidence_score": 89,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/products?search=<details open ontoggle=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products?search=<input onfocus=alert('xss') autofocus>",
+      "confidence_score": 89,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/products?search=<video src=x onerror=alert('xss')>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/products?search=<input onfocus=alert('xss') autofocus>",
+      "confidence_score": 89,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products?search=<marquee onstart=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products?search=<details open ontoggle=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/products?search=<marquee onstart=alert('xss')>",
+      "confidence_score": 86,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "XSS",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products?search=<body onload=alert('xss')>",
+      "confidence_score": 83,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?file=../../../../etc/shadow",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?file=....\\....\\windows\\system.ini",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?file=....//....//etc/passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?file=..\\..\\windows\\system32\\drivers\\etc\\hosts",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?file=../../../etc/hosts",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?file=....\\....\\windows\\system.ini",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?file=..\\..\\..\\..\\etc\\passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?file=../../../etc/hosts",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?file=../../../etc/hosts",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?file=..\\..\\..\\windows\\win.ini",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?file=..\\..\\..\\..\\etc\\passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?file=../../../../etc/shadow",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?file=....\\....\\windows\\system.ini",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?file=..\\..\\..\\windows\\win.ini",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?file=../../../etc/hosts",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?file=..\\..\\..\\..\\etc\\passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?file=..\\..\\..\\windows\\win.ini",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?file=../../etc/passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?file=../../etc/passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?file=....\\....\\windows\\system.ini",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?file=..\\..\\..\\..\\etc\\passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?file=%2e%2e%2f%2e%2e%2fetc%2fpasswd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?file=..\\..\\windows\\system32\\drivers\\etc\\hosts",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?file=..\\..\\..\\windows\\win.ini",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?file=....//....//etc/passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?file=%2e%2e%2f%2e%2e%2fetc%2fpasswd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?file=....//....//etc/passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?file=....//....//etc/passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?file=..\\..\\windows\\system32\\drivers\\etc\\hosts",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?file=..\\..\\windows\\system32\\drivers\\etc\\hosts",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?file=../../../etc/hosts",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?file=%2e%2e%2f%2e%2e%2fetc%2fpasswd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?file=..\\..\\windows\\system32\\drivers\\etc\\hosts",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?file=....//....//etc/passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?file=....\\....\\windows\\system.ini",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?file=../../etc/passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users?file=../../../../etc/shadow",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?file=../../../../etc/shadow",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users?file=../../etc/passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users?file=%2e%2e%2f%2e%2e%2fetc%2fpasswd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users?file=../../../../etc/shadow",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "PATH_TRAVERSAL",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users?file=../../etc/passwd",
+      "confidence_score": 75,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/search",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/config",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/rest/user/login",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/version",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/users",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/admin",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/search",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/search",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/config",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/security",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/search",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/api",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/login",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/search",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/rest/user/login",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/security",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/config",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/search",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/admin",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/search",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/api",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/users",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/search",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/version",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/users",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/products",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/security",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/rest/user/login",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/api",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/rest/user/login",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/login",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/login",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/admin",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/version",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/products",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/admin",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/products",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/version",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/search",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/login",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/api",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/version",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/rest/user/login",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/users",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/config",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.104",
+      "uri": "/api/products",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/products",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/api/users",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/admin",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/search",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.102",
+      "uri": "/api/security",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.100",
+      "uri": "/api/config",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/login",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.101",
+      "uri": "/api",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "SCANNER_ACTIVITY",
+      "ip_address": "192.168.1.103",
+      "uri": "/api/security",
+      "confidence_score": 80,
+      "severity": "MEDIUM"
+    },
+    {
+      "threat_type": "BRUTE_FORCE",
+      "ip_address": "192.168.1.101",
+      "uri": "/rest/user/login",
+      "confidence_score": 100,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "BRUTE_FORCE",
+      "ip_address": "192.168.1.102",
+      "uri": "/rest/user/login",
+      "confidence_score": 100,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "BRUTE_FORCE",
+      "ip_address": "192.168.1.103",
+      "uri": "/rest/user/login",
+      "confidence_score": 100,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "BRUTE_FORCE",
+      "ip_address": "192.168.1.104",
+      "uri": "/rest/user/login",
+      "confidence_score": 100,
+      "severity": "HIGH"
+    },
+    {
+      "threat_type": "BRUTE_FORCE",
+      "ip_address": "192.168.1.100",
+      "uri": "/rest/user/login",
+      "confidence_score": 100,
+      "severity": "HIGH"
+    }
+  ]
+}
